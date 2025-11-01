@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SMIT Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <h1>Registration Form - SMIT</h1>
+    <p class="subtitle">Services - Education - Registration</p>
+    <form id="admissionForm">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="country">Select Country</label>
+          <select id="country" name="country" required>
+            <option value="">Select country</option>
+            <option value="Pakistan">Pakistan</option>
+            <option value="Turkey">Turkey</option>
+            <option value="Yemen">Yemen</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="classPref">Select Class Preference</label>
+          <select id="classPref" name="classPref" required>
+            <option value="">Select class preference</option>
+            <option value="Onsite">Onsite</option>
+            <option value="Online">Online</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="gender">Select Gender</label>
+          <select id="gender" name="gender" required>
+            <option value="">Select gender</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="city">Select City</label>
+          <select id="city" name="city" required>
+            <option value="">Select city</option>
+            <option value="Karachi">Karachi</option>
+            <option value="Lahore">Lahore</option>
+            <option value="Islamabad">Islamabad</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="course">Select Course or Event</label>
+          <select id="course" name="course" required>
+            <option value="">Select course</option>
+            <option value="Web Development">Web Development</option>
+            <option value="Graphic Design">Graphic Design</option>
+            <option value="App Development">App Development</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="fullname">Full Name</label>
+          <input type="text" id="fullname" placeholder="Full name" name="fullName"  required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="father">Father Name</label>
+          <input type="text" id="father" name="fatherName" placeholder="Father name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="Email" name="email" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="phone">Phone</label>
+          <input type="text" id="phone" placeholder="Phone number" name="phone" required>
+        </div>
+
+        <div class="form-group">
+          <label for="cnic">CNIC</label>
+          <input type="text" id="cnic" placeholder="CNIC" name="cnic" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="fcnic">Father's CNIC (Optional)</label>
+          <input type="text" id="fcnic" placeholder="Father's CNIC" name="fatherCnic">
+        </div>
+
+        <div class="form-group">
+          <label for="dob">Date of Birth</label>
+          <input type="date" id="dob" name="dob" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="computer">Select Your Computer Proficiency</label>
+          <select id="computer" name="computer" required>
+            <option value="">Select proficiency</option>
+            <option value="Beginner">Beginner</option>
+            <option value="Intermediate">Intermediate</option>
+            <option value="Advanced">Advanced</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="laptop">Do You Have a Laptop?</label>
+          <select id="laptop" name="laptop" required>
+            <option value="">Select option</option>
+            <option value="Yes">Yes</option>
+            <option value="No">No</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group full-width">
+          <label for="qualification">Last Qualification</label>
+          <select id="qualification" name="qualification" required>
+            <option value="">Select qualification</option>
+            <option value="Matric">Matric</option>
+            <option value="Intermediate">Intermediate</option>
+            <option value="Bachelor">Bachelor</option>
+            <option value="Master">Master</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group full-width">
+          <label for="address">Full Address</label>
+          <textarea id="address" name="address" rows="3" placeholder="Enter your full address" required></textarea>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group full-width upload-section">
+          <label for="photo">Upload Your Recent Picture</label>
+          <input type="file" id="photo" accept="image/png, image/jpeg" required>
+
+          <div class="note-box">
+            <p><strong>📸 Picture Instructions:</strong></p>
+            <ul>
+              <li>With white or blue background</li>
+              <li>File size must be less than <b>1MB</b></li>
+              <li>File type: <b>jpg, jpeg, png</b></li>
+              <li>Upload your recent passport size picture</li>
+              <li>Your face should be clearly visible without any glasses</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group full-width declaration-box">
+          <h3>Declaration</h3>
+          <ol>
+            <li>
+              I hereby, solemnly declare that the data and facts mentioned herein are true and correct to the best of my
+              knowledge. Further, I will abide by all the established and future regulations and policies of SWIT.
+            </li>
+            <li>
+              I hereby accept the responsibilities of good conduct and guarantee that I will not be involved in any
+              other activity, political or ethical, but learning during my stay in the program.
+            </li>
+            <li>
+              Defiance will render my admission canceled at any point in time.
+            </li>
+            <li>
+              Upon completion of the course, I will complete the required project by SWIT.
+            </li>
+            <li>
+              It's mandatory for female students to wear abaya/hijab in the class.
+            </li>
+          </ol>
+        </div>
+      </div>
+      <div class="form-row">
+        <button type="submit" class="btn-submit full-width-btn">Submit Form</button>
+      </div>
+
+      <script type="module" src="script.js"></script>
+
+</body>
+
+</html>
